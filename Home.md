@@ -1,1 +1,1 @@
-Welcome to the nonebot-plugin-xjie-weather wiki!
+[[配置高德]]
